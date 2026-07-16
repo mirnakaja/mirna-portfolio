@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Mirna K</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@300;400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a href="index.html" class="logo">Personal Portfolio<span class="dot">.</span></a>
+    <button class="navtoggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="navlinks" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="awards.html">Awards</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section class="page-section wrap">
+    <span class="eyebrow">say hello</span>
+    <h2 class="section-title">Contact</h2>
+    <svg class="squiggle" viewBox="0 0 130 14"><path d="M2 8 Q 20 2, 35 8 T 68 8 T 100 8 T 128 8"/></svg>
+
+    <div class="contact-box">
+      <div class="contact-columns">
+        <div class="contact-info">
+          <h2>Let's Connect</h2>
+          <p>I'm looking for opportunities in Data Analytics and Business Intelligence. If you've got a role, a project, or just want to talk data — my inbox is open.</p>
+          <div class="info-row">
+            <span class="icon">✉</span>
+            <a href="mailto:kajamirna@gmail.com">kajamirna@gmail.com</a>
+          </div>
+          <div class="info-row">
+            <span class="icon">☎</span>
+            <a href="tel:+918015644460">80156 44460</a>
+          </div>
+          <div class="info-row">
+            <span class="icon">in</span>
+            <a href="https://www.linkedin.com/in/mirna-k-642392272" target="_blank" rel="noopener">linkedin.com/in/mirna-k-642392272</a>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <label for="cf-name">Your Name</label>
+          <input type="text" id="cf-name" placeholder="Your full name">
+
+          <label for="cf-email">Your Email</label>
+          <input type="email" id="cf-email" placeholder="you@example.com">
+
+          <label for="cf-subject">Subject</label>
+          <input type="text" id="cf-subject" placeholder="Job Opportunity / Collaboration / Query">
+
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" rows="5" placeholder="Write your message here..."></textarea>
+
+          <button type="button" id="cf-send" class="btn btn-contact">Send Message</button>
+          <div class="form-note">Opens your email app with the message ready to send.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer>
+  <div class="hand">Mirna K</div>
+  <div>© 2026 · Built with data, ink, and a little bit of doodling.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
